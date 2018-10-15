@@ -12,4 +12,4 @@ Reference：
 
 [5]. [NormFace](https://blog.csdn.net/dreamer_on_air/article/details/78142278)
 
-[6]. [风格迁移](https://blog.csdn.net/qq_25737169/article/details/79192211)a
+[6]. [风格迁移](https://blog.csdn.net/qq_25737169/article/details/79192211)
