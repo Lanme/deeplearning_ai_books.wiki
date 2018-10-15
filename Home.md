@@ -1,0 +1,13 @@
+Welcome to the deeplearning_ai_books wiki!
+
+Reference：
+
+[1]. [CNN反向传播](https://www.cnblogs.com/pinard/p/6494810.html)
+
+[2]. [RNN反向传播](https://www.cnblogs.com/pinard/p/6509630.html)
+
+[3]. [受限玻尔兹曼机](https://www.cnblogs.com/pinard/p/6530523.html)
+
+[4]. [Siamese Network](https://www.jianshu.com/p/92d7f6eaacf5)
+
+[5]. [NormFace](https://blog.csdn.net/dreamer_on_air/article/details/78142278)
