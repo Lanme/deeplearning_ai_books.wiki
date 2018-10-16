@@ -21,3 +21,5 @@ Reference：
 [9]. [BILSTM+CRF](https://arxiv.org/pdf/1508.01991.pdf)
 
 [10]. [segnet](https://arxiv.org/pdf/1511.00561.pdf)
+
+[11]. [FCN](https://blog.csdn.net/sinat_24143931/article/details/78696442)
