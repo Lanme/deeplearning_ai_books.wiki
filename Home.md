@@ -24,4 +24,5 @@ Reference：
 
 [11]. [FCN](https://blog.csdn.net/sinat_24143931/article/details/78696442)
 
-[12]. [反卷积](https://distill.pub/2016/deconv-checkerboard/)
+[12]. [反卷积和棋盘效应](https://distill.pub/2016/deconv-checkerboard/)
+
