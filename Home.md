@@ -23,3 +23,5 @@ Reference：
 [10]. [segnet](https://arxiv.org/pdf/1511.00561.pdf)
 
 [11]. [FCN](https://blog.csdn.net/sinat_24143931/article/details/78696442)
+
+[12]. [反卷积](https://distill.pub/2016/deconv-checkerboard/)
