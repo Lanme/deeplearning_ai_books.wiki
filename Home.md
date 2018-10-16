@@ -17,3 +17,7 @@ Reference：
 [7]. [BatchNorm VS InstanceNorm](https://blog.csdn.net/LemonTree_Summer/article/details/80828938)
 
 [8]. [ResNet](https://blog.csdn.net/u011808673/article/details/78836617)
+
+[9]. [BILSTM+CRF](https://arxiv.org/pdf/1508.01991.pdf)
+
+[10]. [segnet](https://arxiv.org/pdf/1511.00561.pdf)
