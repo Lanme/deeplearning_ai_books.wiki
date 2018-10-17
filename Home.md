@@ -26,3 +26,5 @@ Reference：
 
 [12]. [反卷积和棋盘效应](https://distill.pub/2016/deconv-checkerboard/)
 
+[13]. [GRU](https://blog.csdn.net/wangyangzhizhou/article/details/77332582)
+
