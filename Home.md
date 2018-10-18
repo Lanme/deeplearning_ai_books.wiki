@@ -33,3 +33,5 @@ Reference：
 [15]. [word2vec](https://www.cnblogs.com/pinard/p/7160330.html)
 
 [16]. [CapsNet](https://zhuanlan.zhihu.com/p/31262148)
+
+[17]. [Glove](http://www.foldl.me/2014/glove-python/)
