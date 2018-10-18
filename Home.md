@@ -30,4 +30,4 @@ Reference：
 
 [14]. [BRNN](https://sthsf.github.io/2017/08/31/Tensorflow%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86-bidirectional-rnn/)
 
-[15].
+[15].[word2vec](https://www.cnblogs.com/pinard/p/7160330.html)
