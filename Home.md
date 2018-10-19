@@ -37,3 +37,5 @@ Reference：
 [17]. [Glove](http://www.foldl.me/2014/glove-python/)
 
 [18]. [多分枝CNN](https://www.jianshu.com/p/270d5de903b6)
+
+[19]. [集束搜索](https://cloud.tencent.com/developer/article/1042446)
