@@ -18,7 +18,7 @@ Reference：
 
 [8]. [ResNet](https://arxiv.org/pdf/1512.03385.pdf)
 
-[9]. [BILSTM+CRF](https://arxiv.org/pdf/1508.01991.pdf)
+[9]. [BILSTM+CRF](https://zhuanlan.zhihu.com/p/44042528)
 
 [10]. [segnet](https://arxiv.org/pdf/1511.00561.pdf)
 
