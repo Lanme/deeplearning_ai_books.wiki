@@ -41,3 +41,5 @@ Reference：
 [19]. [集束搜索](https://cloud.tencent.com/developer/article/1042446)
 
 [20]. [Inception Network](https://www.leiphone.com/news/201806/sUuRFBdicUF4MfxX.html)
+
+[21]. [变分自编码器](https://cloud.tencent.com/developer/article/1096650)
