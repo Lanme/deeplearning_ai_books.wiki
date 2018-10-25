@@ -44,4 +44,4 @@ Reference：
 
 [21]. [变分自编码器](https://cloud.tencent.com/developer/article/1096650)
 
-[22]. [seq2seq](https://zhuanlan.zhihu.com/p/40920384)
+[22]. [seq2seq](https://blog.csdn.net/xy_free/article/details/80397426)
