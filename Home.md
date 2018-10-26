@@ -38,7 +38,7 @@ Reference：
 
 [18]. [多分枝CNN](https://www.jianshu.com/p/270d5de903b6)
 
-[19]. [集束搜索](https://cloud.tencent.com/developer/article/1042446)
+[19]. [集束搜索](https://blog.csdn.net/guolindonggld/article/details/79938567)
 
 [20]. [Inception Network](https://www.leiphone.com/news/201806/sUuRFBdicUF4MfxX.html)
 
