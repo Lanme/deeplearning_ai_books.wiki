@@ -45,3 +45,5 @@ Reference：
 [21]. [变分自编码器](https://cloud.tencent.com/developer/article/1096650)
 
 [22]. [seq2seq](https://blog.csdn.net/xy_free/article/details/80397426)
+
+[23]. [自编码器](https://www.jiqizhixin.com/articles/2018-05-20-3)
