@@ -47,3 +47,5 @@ Reference：
 [22]. [seq2seq](https://blog.csdn.net/xy_free/article/details/80397426)
 
 [23]. [自编码器](https://www.jiqizhixin.com/articles/2018-05-20-3)
+
+[24]. [梯度截断](https://www.jiqizhixin.com/articles/2017-12-21-14)
