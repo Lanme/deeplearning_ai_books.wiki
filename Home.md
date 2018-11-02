@@ -49,3 +49,7 @@ Reference：
 [23]. [自编码器](https://www.jiqizhixin.com/articles/2018-05-20-3)
 
 [24]. [梯度截断](https://www.jiqizhixin.com/articles/2017-12-21-14)
+
+[25]. [attention](https://www.jianshu.com/p/3f2d4bc126e6)
+
+[26]. [dmn](https://blog.csdn.net/liuchonge/article/details/78205974)
