@@ -54,4 +54,4 @@ Reference：
 
 [26]. [dmn](https://blog.csdn.net/liuchonge/article/details/78205974)
 
-[27]. [机器翻译](https://mp.weixin.qq.com/s/DIqjVxF_kACkivzez4_Hog)
+[27]. [机器翻译](http://pytorch.apachecn.org/cn/tutorials/intermediate/seq2seq_translation_tutorial.html)
