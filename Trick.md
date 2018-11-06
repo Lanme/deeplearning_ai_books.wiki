@@ -1,3 +1,3 @@
-1、 14 年的一篇文章 Sequence to Sequence Learning with Neural Networks 提出了一个有意思的 trick，即在模型训练的过程中将原始句子进行反转，取得了一定的效果。 
+1、 14 年的一篇文章 Sequence to Sequence Learning with Neural Networks 提出了一个有意思的 trick，即在模型训练的过程中将原始句子进行反转，此处，将其用在分类问题上也有一定的效果。
 
-2、 
+2、 虽然LSTM能避免梯度弥散问题，但是不能对抗梯度爆炸问题（Exploding Gradient）。为了对抗梯度爆炸，一般会对梯度进行裁剪。梯度剪裁的方法一般有两种，一种是当梯度的某个维度绝对值大于某个上限的时候，就剪裁为上限。另一种是梯度的L2范数大于上限后，让梯度除以范数，避免过大Bengio的原文中用的另一个trick是他们的输入序列是反向输入的，也就是说实际输入模型的顺序并不是，`How are you`而是`you are How`。至于为什么这样效果更好，还是一个迷。[pdf](https://arxiv.org/pdf/1406.1078.pdf)
