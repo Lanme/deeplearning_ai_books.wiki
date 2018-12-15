@@ -21,4 +21,4 @@ reference:
 [2]. [url](https://mp.weixin.qq.com/s/Q0jxUiFFbrEMhy5Sv8979A)
 
 5、pseudo labling
-https://www.kaggle.com/c/carvana-image-masking-challenge/discussion/38298
+https://www.analyticsvidhya.com/blog/2017/09/pseudo-labelling-semi-supervised-learning-technique/
