@@ -19,3 +19,6 @@ reference:
 [1]. [pdf](https://arxiv.org/pdf/1406.1078.pdf)
 
 [2]. [url](https://mp.weixin.qq.com/s/Q0jxUiFFbrEMhy5Sv8979A)
+
+5、pseudo labling
+https://www.kaggle.com/farisai/titanic-using-the-pseudo-labeling-method
