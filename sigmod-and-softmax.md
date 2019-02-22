@@ -35,6 +35,6 @@ $$
 $$
 j≠k: \\
 y' = \frac{0 \cdot \sum_k e^{z_k} - e^{z_j} \cdot e^{z_i}}{(\sum_k e^{z_k})^{2}} \\
-= - \frac{e^{z_j}}{\sum_k e^{z_k}} \cdot \frac{e^{z_i}}{\sum_k e^{z_k}} \\
-=-y_i*y_j
+= - \frac{e^{z_j}}{\sum_k e^{z_k}} \cdot \frac{e^{z_k}}{\sum_k e^{z_k}} \\
+=-y_k*y_j
 $$
