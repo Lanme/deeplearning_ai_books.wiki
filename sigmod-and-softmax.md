@@ -20,21 +20,7 @@ y = \frac{e^{z_j}}{\sum _k e^{z_k}}
 $$
 softmax求导：
 $$
-y' = \frac{\partial y}{\partial x} \\
+y' = \frac{\partial y}{\partial z_i} \\
 $$
-
-$$
-j==k: \\
-y' = \frac{(e^{z_j})' \cdot \sum_k e^{z_k} - e^{z_j} \cdot e^{z_j}}{(\sum_k e^{z_k})^{2}} \\
-=\frac{e^{z_j}}{\sum_k e^{z_k}} - \frac{e^{z_j}}{\sum_k e^{z_k}} \cdot \frac{e^{z_j}}{\sum_k e^{z_k}} \\
-=y(1-y)
-\\
-$$
-
-
-$$
-j≠k: \\
-y' = \frac{0 \cdot \sum_k e^{z_k} - e^{z_j} \cdot e^{z_j}}{(\sum_k e^{z_k})^{2}} \\
-= - \frac{e^{z_j}}{\sum_k e^{z_k}} \cdot \frac{e^{z_k}}{\sum_k e^{z_k}} \\
-=-y_k*y_j
-$$
+这里公式是对$z_i$求导
+![pic](https://img-blog.csdn.net/20160402210606265)
