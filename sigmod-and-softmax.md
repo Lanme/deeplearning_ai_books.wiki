@@ -16,11 +16,11 @@ $$
 
 softmax公式：
 $$
-y = \frac{e^{z_j}}{\sum _k e^{z_k}}
+a_j = \frac{e^{z_j}}{\sum _k e^{z_k}}
 $$
 softmax求导：
 $$
-y' = \frac{\partial y}{\partial z_i} \\
+a_j' = \frac{\partial a_j}{\partial z_i} \\
 $$
 这里公式是对$z_i$求导
 ![pic](https://img-blog.csdn.net/20160402210606265)
